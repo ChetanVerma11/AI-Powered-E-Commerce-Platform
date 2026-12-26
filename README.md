@@ -6,6 +6,50 @@ Designed to feel like a clean, modern real-world retail platform rather than a g
 
 ---
 
+## Screenshots
+
+### Home
+
+**Home page**
+
+![Home page](screenshots/home-hero.png)
+
+**Shop by category**
+
+![Shop by category](screenshots/home-categories.png)
+
+**AI recommendations**
+
+![AI recommendations](screenshots/home-recommendations.png)
+
+**New arrivals**
+
+![New arrivals](screenshots/home-new-arrivals.png)
+
+### Shop
+
+**Product listing with filters**
+
+![Product listing with filters](screenshots/shop-products.png)
+
+**Ratings, brands and pagination**
+
+![Ratings, brands and pagination](screenshots/shop-pagination.png)
+
+### AI Shopping Assistant
+
+**AI shopping assistant**
+
+![AI shopping assistant](screenshots/ai-assistant.png)
+
+### Account
+
+**Create account page**
+
+![Create account page](screenshots/register.png)
+
+---
+
 ## Key Features
 
 ### Storefront & E-Commerce Core
