@@ -171,7 +171,3 @@ When seeded via `server/utils/seed.js`, the following development accounts are c
 - Vector embeddings (MongoDB Atlas Vector Search) for semantic visual/description similarity
 - Product image uploads via Cloudinary / S3
 - Automated Jest/Playwright end-to-end test suite
-#   A I - P o w e r e d - E - C o m m e r c e - P l a t f o r m  
- #   A I - P o w e r e d - E - C o m m e r c e - P l a t f o r m  
- #   A I - P o w e r e d - E - C o m m e r c e - P l a t f o r m  
- 
